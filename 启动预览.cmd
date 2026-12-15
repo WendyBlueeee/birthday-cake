@@ -1,0 +1,11 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+where.exe node >nul 2>nul
+if errorlevel 1 (
+    echo Node.js 22.12 or newer is required.
+    pause
+    exit /b 1
+)
+node scripts/open.mjs
+if errorlevel 1 pause
