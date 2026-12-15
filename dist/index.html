@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#030303">
+    <title>给甘明星的 28 岁生日礼物</title>
+    <link rel="icon" href="./spark.svg">
+    <link rel="preload" href="./fonts/pinyon.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DYaoirsE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Ce3WVw38.css">
+</head>
+<body data-phase="gift">
+    <audio id="music" hidden preload="auto" src="./music/old-tape.mp3"></audio>
+    <main id="stage" aria-label="星尘生日礼物">
+        <canvas id="aurora" aria-hidden="true"></canvas>
+        <canvas id="sky" aria-hidden="true"></canvas>
+        <canvas id="cloud" aria-label="可拖动旋转、滚轮缩放的三维粒子"></canvas>
+        <canvas id="lights" aria-hidden="true"></canvas>
+        <canvas id="photos" aria-hidden="true"></canvas>
+    </main>
+    <div id="loading" role="status">正在点亮星空</div>
+    <div id="conclusion" role="status" aria-live="polite"></div>
+    <div id="interface">
+        <div class="top left group" id="sound-tools">
+            <button type="button" id="audio" data-icon="sound" aria-pressed="true" aria-label="音乐" title="关闭音乐"><span>音乐</span></button>
+            <button type="button" id="reset" data-icon="replay"><span>重播</span></button>
+        </div>
+        <div class="top right group">
+            <button type="button" id="hide" data-icon="eye" aria-label="隐藏控件" title="隐藏控件 (H)"><span>隐藏控件</span></button>
+            <button type="button" id="full" data-icon="full" aria-label="全屏" title="全屏 (F)"></button>
+        </div>
+        <div id="tip" hidden></div>
+        <div id="guide">
+            <div id="progress" aria-label="点烛进度"></div>
+            <div id="prompt"><i></i><strong id="hint"></strong><i></i></div>
+            <div id="actions">
+                <button type="button" id="prev" hidden aria-label="上一张"><span>上一张</span></button>
+                <button type="button" id="primary" data-icon="gift"><span>打开礼物</span></button>
+                <button type="button" id="next" hidden aria-label="下一张"><span>下一张</span></button>
+                <button type="button" id="alternate" hidden><span></span></button>
+            </div>
+        </div>
+        <div class="bottom left group" id="inputs">
+            <button type="button" id="camera" data-icon="video" aria-pressed="false" title="开启摄像头"><span>开启摄像头</span></button>
+            <button type="button" id="mic" data-icon="mic" aria-pressed="false" title="开启麦克风"><span>麦克风</span></button>
+        </div>
+        <div class="bottom right group" id="view">
+            <button id="mode" data-icon="orbit" hidden><span>自由观赏</span></button>
+            <button id="home" data-icon="home"><span>复原视角</span></button>
+        </div>
+    </div>
+    <div id="preview" hidden>
+        <div id="cameraFrame">
+            <video muted autoplay playsinline></video>
+            <canvas id="skeleton"></canvas>
+            <button type="button" id="stop" data-icon="close" aria-label="关闭摄像头"></button>
+        </div>
+        <button id="keepPreview" type="button" role="switch" aria-checked="false" aria-label="隐藏控件时保留人像" aria-keyshortcuts="V" title="隐藏控件时保留人像和手部骨骼 (V)">
+            <span>隐藏时保留人像</span><i aria-hidden="true"></i>
+        </button>
+    </div>
+    <button id="show" class="top right" data-icon="eyeClosed" hidden aria-label="显示控件" title="显示控件 (H)"></button>
+    <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
